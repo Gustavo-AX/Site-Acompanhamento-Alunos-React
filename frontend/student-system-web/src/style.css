@@ -1,0 +1,142 @@
+
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* esquerda */
+.left-panel {
+  width: 35%;
+  background-color: #f5f6fa;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 24px;
+}
+
+/* direita */
+.right-panel {
+  width: 65%;
+  background-color: #ffffff;
+
+  display: flex;
+  flex-direction: column;   
+  justify-content: center;
+  align-items: center;
+
+  gap: 32px;               
+}
+
+.add-student-btn {
+  background-color: #27ae60;
+  color: white;
+
+  border: none;
+  border-radius: 999px;
+
+  padding: 16px 36px;
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-student-btn:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+.add-student-btn:active {
+  transform: scale(0.97);
+}
+
+/* legenda*/
+
+.legend {
+  display: table;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.legend-item {
+  display: table-row;
+}
+
+.legend-cell {
+  display: table-cell;
+  padding: 14px 24px;
+
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  min-width: 240px;
+}
+
+/* Verde */
+.legend-cell.above-average {
+  background-color: #2ecc71;
+}
+
+/* Vermelho */
+.legend-cell.low-attendance {
+  background-color: #e74c3c;
+}
+
+/* Roxo - acima da média + frequência baixa */
+.legend-cell.both {
+  background-color: #9b59b6;
+}
+
+/* Azul - aluno normal */
+.legend-cell.no-label {
+  background-color: #3498db;
+}
+
+/* tabela*/
+
+table {
+  width: 100%;
+  max-width: 900px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgb(0, 0, 0);
+}
+
+/* cabeçalho */
+table thead th {
+  background-color: #2c3e50;
+  color: white;
+
+  padding: 14px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* células */
+table tbody td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* linhas */
+table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+/* hover */
+table tbody tr:hover {
+  background-color: #ffffff;
+}       
